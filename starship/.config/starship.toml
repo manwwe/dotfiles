@@ -2,8 +2,9 @@
 
 add_newline = true
 
-# Cambia aquí la paleta: "tokyo_night", "catppuccin_mocha" o "gruvbox"
-palette = "gruvbox"
+# Cambia aquí la paleta: "ocean", "tokyo_night", "catppuccin_mocha", "gruvbox",
+# "nord", "everforest", "kanagawa", "dracula", "base1", "base2" o "base3"
+palette = "base3"
 
 format = """
 $directory${custom.repo_icon}$git_branch$git_status
@@ -11,7 +12,7 @@ $character"""
 
 # Línea 1: bloques cuadrados, sin separadores
 [directory]
-style = "bold fg:text bg:dir"
+style = "bold fg:dir_text bg:dir"
 format = "[  $path ]($style)"
 truncation_length = 2
 truncate_to_repo = false
@@ -52,8 +53,19 @@ success_symbol = "[\U000f02a0](fg:apple) [\uf101](bold fg:ok)"
 error_symbol = "[\U000f02a0](fg:apple) [\uf101](bold fg:err)"
 
 # Paletas
+[palettes.ocean]
+text     = "#1b2a35"
+dir_text = "#CFEAE0"
+dir      = "#2F4A63"
+branch   = "#5B91A3"
+status   = "#CFEAE0"
+apple    = "#CFEAE0"
+ok       = "#5B91A3"
+err      = "#e06c75"
+
 [palettes.tokyo_night]
 text   = "#1a1b26"
+dir_text = "#1a1b26"
 dir    = "#7aa2f7"
 branch = "#9ece6a"
 status = "#e0af68"
@@ -63,6 +75,7 @@ err    = "#f7768e"
 
 [palettes.catppuccin_mocha]
 text   = "#11111b"
+dir_text = "#11111b"
 dir    = "#89b4fa"
 branch = "#a6e3a1"
 status = "#f9e2af"
@@ -72,9 +85,80 @@ err    = "#f38ba8"
 
 [palettes.gruvbox]
 text   = "#282828"
+dir_text = "#282828"
 dir    = "#83a598"
 branch = "#b8bb26"
 status = "#fabd2f"
 apple  = "#ebdbb2"
 ok     = "#b8bb26"
 err    = "#fb4934"
+
+[palettes.nord]
+text     = "#2e3440"
+dir_text = "#2e3440"
+dir      = "#81a1c1"
+branch   = "#88c0d0"
+status   = "#ebcb8b"
+apple    = "#d8dee9"
+ok       = "#a3be8c"
+err      = "#bf616a"
+
+[palettes.everforest]
+text     = "#2d353b"
+dir_text = "#2d353b"
+dir      = "#a7c080"
+branch   = "#83c092"
+status   = "#dbbc7f"
+apple    = "#d3c6aa"
+ok       = "#a7c080"
+err      = "#e67e80"
+
+[palettes.kanagawa]
+text     = "#1f1f28"
+dir_text = "#1f1f28"
+dir      = "#7e9cd8"
+branch   = "#98bb6c"
+status   = "#e6c384"
+apple    = "#dcd7ba"
+ok       = "#98bb6c"
+err      = "#e46876"
+
+[palettes.dracula]
+text     = "#282a36"
+dir_text = "#282a36"
+dir      = "#bd93f9"
+branch   = "#ff79c6"
+status   = "#f1fa8c"
+apple    = "#f8f8f2"
+ok       = "#50fa7b"
+err      = "#ff5555"
+
+[palettes.base1]
+text     = "#27374D"
+dir_text = "#DDE6ED"
+dir      = "#526D82"
+branch   = "#9DB2BF"
+status   = "#DDE6ED"
+apple    = "#DDE6ED"
+ok       = "#9DB2BF"
+err      = "#e06c75"
+
+[palettes.base2]
+text     = "#45474B"
+dir_text = "#EEEEEE"
+dir      = "#45474B"
+branch   = "#F4CE14"
+status   = "#F5F7F8"
+apple    = "#F5F7F8"
+ok       = "#F4CE14"
+err      = "#e06c75"
+
+[palettes.base3]
+text     = "#212A3E"
+dir_text = "#C8D0DC"
+dir      = "#394867"
+branch   = "#9BA4B5"
+status   = "#F1F6F9"
+apple    = "#F1F6F9"
+ok       = "#9BA4B5"
+err      = "#e06c75"
